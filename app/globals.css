@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5F0E8;
+  --foreground: #3B2F1E;
+  --brown: #7B5E3A;
+  --brown-light: #A07B52;
+  --brown-dark: #5A4228;
+  --gold: #8B7340;
+  --gold-light: #C4A96B;
+  --cobalt: #1A56DB;
+  --flame: #E8600A;
+  --olive: #4A5C2A;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Writing textarea */
+.muse-textarea {
+  width: 100%;
+  min-height: 12rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(123, 94, 58, 0.2);
+  background-color: rgba(255, 255, 255, 0.6);
+  resize: vertical;
+  font-family: Georgia, Cambria, 'Times New Roman', Times, serif;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #5A4228;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.muse-textarea:focus {
+  box-shadow: 0 0 0 2px rgba(123, 94, 58, 0.2);
+  border-color: rgba(123, 94, 58, 0.4);
+}
+.muse-textarea::placeholder { color: rgba(123, 94, 58, 0.4); }
+
+/* Muse question display */
+.muse-question {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.125rem;
+  color: var(--brown);
+  border-left: 4px solid var(--gold);
+  padding-left: 1rem;
+  margin: 1.5rem 0;
+}
+
+/* Quote display */
+.daily-quote {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: var(--brown);
+  font-size: 1.125rem;
+  text-align: center;
+}
+
+/* Print styles */
+@media print {
+  nav, header, button, .no-print { display: none !important; }
+  body { background: white; color: black; }
+  .print-entry { page-break-inside: avoid; margin-bottom: 2rem; }
+}
+
+/* AI themes list */
+.themes-list ul { list-style: disc; padding-left: 1.5rem; }
+.themes-list li { margin-bottom: 0.5rem; color: var(--brown); }
